@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoLED — Letreros de Neón LED Personalizados en La Paz</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="proyecto2.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">
+        <span class="brand-eco">Eco</span><span class="brand-led">LED</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#horarios">Horarios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item">
+            <a class="nav-link nav-social" href="https://www.instagram.com/" target="_blank" rel="noopener">
+              &#9670; Instagram
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== INICIO / HERO ===================== -->
+  <section id="inicio" class="hero-section">
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-content text-center">
+      <p class="hero-tag">Emprendimiento paceño · La Paz, Bolivia</p>
+      <h1 class="hero-title">
+        <span class="neon-text-green">EcoLED</span>
+      </h1>
+      <p class="hero-sub">Letreros de neón LED y controladores Arduino personalizados.<br />Ilumina tu negocio, tu cuarto, tu marca.</p>
+      <div class="hero-btns">
+        <a href="#catalogo" class="btn btn-neon-green">Ver catálogo</a>
+        <a href="#contacto" class="btn btn-neon-outline">Pedir cotización</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">&#9660;</div>
+  </section>
+
+  <!-- ===================== SOBRE NOSOTROS ===================== -->
+  <section id="sobre" class="section-dark py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="section-title">¿Qué es <span class="accent-green">EcoLED</span>?</h2>
+          <p>Somos un emprendimiento paceño especializado en <strong>letreros de neón LED</strong> y circuitos <strong>Arduino personalizados</strong>. Fabricamos letreros con efectos de luz programables, colores vibrantes y diseños únicos para tu negocio o espacio personal.</p>
+          <p>Nuestra tecnología LED consume hasta un 80% menos energía que el neón de gas tradicional, siendo amigable con el medio ambiente y con tu bolsillo.</p>
+          <ul class="feature-list">
+            <li>&#10003; Diseño 100% personalizado</li>
+            <li>&#10003; Controlado por Arduino (efectos animados)</li>
+            <li>&#10003; Bajo consumo energético</li>
+            <li>&#10003; Entrega a domicilio en La Paz</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="stats-box">
+            <div class="stat-item">
+              <span class="stat-num neon-text-green">80%</span>
+              <span class="stat-label">Ahorro energético</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num neon-text-cyan">50K+</span>
+              <span class="stat-label">Horas de vida útil</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num neon-text-pink">∞</span>
+              <span class="stat-label">Diseños posibles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTOS / SERVICIOS ===================== -->
+  <section id="productos" class="section-darker py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-2">Nuestros <span class="accent-cyan">Productos</span></h2>
+      <p class="text-center text-muted mb-5">Soluciones luminosas para cada necesidad</p>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="product-icon cyan-glow">&#9670;</div>
+            <h3>Letreros de Negocio</h3>
+            <p>Nombre de tu tienda, restaurante o salón iluminado con neón LED. Incluye efectos de parpadeo y cambio de color programados en Arduino.</p>
+            <span class="product-tag">Desde Bs. 250</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="product-icon green-glow">&#9670;</div>
+            <h3>Letreros Decorativos</h3>
+            <p>Frases, palabras o figuras para decorar habitaciones, estudios y eventos. Perfectos como regalo o elemento de diseño interior.</p>
+            <span class="product-tag">Desde Bs. 150</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="product-icon pink-glow">&#9670;</div>
+            <h3>Controladores Arduino</h3>
+            <p>Módulos programables para secuencias de luz personalizadas. Efectos de pulso, arcoíris, flash y más. Ideal para eventos y escenarios.</p>
+            <span class="product-tag">Desde Bs. 80</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CATÁLOGO CON IMÁGENES ===================== -->
+  <section id="catalogo" class="section-dark py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-2">Galería / <span class="accent-green">Catálogo</span></h2>
+      <p class="text-center text-muted mb-5">Ejemplos de trabajos realizados</p>
+      <div class="row g-4">
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/Imagen de WhatsApp 2025-11-25 a las 18.48.06_9072fe56.jpg" alt="Letrero LED de bienvenida en tienda paceña" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>LUCES NEON CUADRO LOGO SANTA</strong>
+              <span>Bs. 80</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/Imagen de WhatsApp 2025-11-25 a las 18.48.08_f54b012c.jpg" alt="Letrero neón LED rosa decorativo para habitación" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>CUADRO DECORATIVO</strong>
+              <span>Bs. 90</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/led mesa.jpg" alt="Controlador Arduino con tiras LED de colores" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>MESA DE LUCES NEON CON EFECTO ESPEJO</strong>
+              <span>Bs. 120</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/26bd3a79-d648-4fa6-8124-67a9446a883b.jpeg" alt="Letrero LED de bar en La Paz con efecto neón" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>LETREROS DE LUCES LED</strong>
+              <span>Bs. 85</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/97e850b7-6ea1-459a-8f1a-16a7f217ee72.jpeg" alt="Tiras LED de colores para evento en La Paz" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>LED CON ARDUINO</strong>
+              <span>Bs. 100</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-6">
+          <div class="catalog-card">
+            <img src="img/fd27f23c-3adc-4cbf-8ba6-1ed2578166f7.jpeg" alt="Letrero neón personalizado para negocio en La Paz" class="catalog-img" />
+            <div class="catalog-info">
+              <strong>CUADROS PARA PARED COM NEON Y ARDUINO</strong>
+              <span>Bs. 250</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TABLA DE PRECIOS Y HORARIOS ===================== -->
+  <section id="horarios" class="section-darker py-5">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Tabla de precios -->
+        <div class="col-lg-7">
+          <h2 class="section-title mb-4">Lista de <span class="accent-cyan">Precios</span></h2>
+          <div class="table-wrapper">
+            <table class="table table-dark table-bordered table-hover neon-table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Tamaño</th>
+                  <th>Precio (Bs.)</th>
+                  <th>Entrega</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Letrero de negocio</td>
+                  <td>30×15 cm</td>
+                  <td class="price-cell">Bs. 250</td>
+                  <td>5–7 días</td>
+                </tr>
+                <tr>
+                  <td>Letrero de negocio</td>
+                  <td>60×30 cm</td>
+                  <td class="price-cell">Bs. 450</td>
+                  <td>7–10 días</td>
+                </tr>
+                <tr>
+                  <td>Letrero decorativo</td>
+                  <td>20×10 cm</td>
+                  <td class="price-cell">Bs. 150</td>
+                  <td>3–5 días</td>
+                </tr>
+                <tr>
+                  <td>Letrero decorativo</td>
+                  <td>40×20 cm</td>
+                  <td class="price-cell">Bs. 280</td>
+                  <td>5–7 días</td>
+                </tr>
+                <tr>
+                  <td>Kit Arduino básico</td>
+                  <td>—</td>
+                  <td class="price-cell">Bs. 80</td>
+                  <td>2–3 días</td>
+                </tr>
+                <tr>
+                  <td>Kit Arduino RGB avanzado</td>
+                  <td>—</td>
+                  <td class="price-cell">Bs. 180</td>
+                  <td>5–7 días</td>
+                </tr>
+                <tr>
+                  <td>Tiras LED por metro</td>
+                  <td>1 m</td>
+                  <td class="price-cell">Bs. 35</td>
+                  <td>1–2 días</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">* Precios incluyen programación Arduino básica. Diseños complejos tienen recargo.</p>
+        </div>
+
+        <!-- Horarios de atención -->
+        <div class="col-lg-5">
+          <h2 class="section-title mb-4">Horario de <span class="accent-green">Atención</span></h2>
+          <div class="schedule-box">
+            <div class="schedule-row">
+              <span class="day">Lunes – Viernes</span>
+              <span class="time neon-text-green">9:00 – 19:00</span>
+            </div>
+            <div class="schedule-row">
+              <span class="day">Sábados</span>
+              <span class="time neon-text-cyan">9:00 – 14:00</span>
+            </div>
+            <div class="schedule-row closed">
+              <span class="day">Domingos</span>
+              <span class="time">Cerrado</span>
+            </div>
+          </div>
+
+          <div class="location-box mt-4">
+            <h4>&#9670; Ubicación</h4>
+            <p>Zona Alto Lima, La Paz/El Alto — Bolivia</p>
+            <p>Pedidos y consultas también vía WhatsApp:</p>
+            <a href="https://wa.me/59172540164" target="_blank" class="btn btn-neon-green btn-sm">
+              WhatsApp EcoLED
+            </a>
+            <p class="mt-3">
+              <a href="https://maps.google.com/?q=Sopocachi,La+Paz,Bolivia" target="_blank" class="ext-link">
+                &#8599; Ver en Google Maps
+              </a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FORMULARIO DE CONTACTO ===================== -->
+  <section id="contacto" class="section-dark py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <h2 class="section-title text-center mb-2">Contáctanos / <span class="accent-pink">Cotización</span></h2>
+          <p class="text-center text-muted mb-5">Cuéntanos tu idea y te enviamos un presupuesto sin costo</p>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="mb-4">
+              <label for="nombre" class="form-label">Nombre completo *</label>
+              <input type="text" class="form-control neon-input" id="nombre" placeholder="Tu nombre" required />
+            </div>
+
+            <div class="mb-4">
+              <label for="telefono" class="form-label">Teléfono / WhatsApp *</label>
+              <input type="tel" class="form-control neon-input" id="telefono" placeholder="+591 7X XXX XXX" required />
+            </div>
+
+            <div class="mb-4">
+              <label for="email" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control neon-input" id="email" placeholder="tucorreo@ejemplo.com" />
+            </div>
+
+            <div class="mb-4">
+              <label for="tipo" class="form-label">Tipo de letrero *</label>
+              <select class="form-select neon-input" id="tipo" required>
+                <option value="">Selecciona una opción</option>
+                <option>Letrero para negocio</option>
+                <option>Letrero decorativo</option>
+                <option>Kit Arduino personalizado</option>
+                <option>Tiras LED</option>
+                <option>Otro / consulta</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label for="mensaje" class="form-label">Mensaje / descripción del pedido *</label>
+              <textarea class="form-control neon-input" id="mensaje" rows="5" placeholder="Describe tu idea: texto del letrero, colores, tamaño aproximado, uso..." required></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-neon-green btn-lg px-5">
+                Enviar solicitud &#9670;
+              </button>
+            </div>
+
+            <div id="formSuccess" class="alert-success-neon mt-4 d-none">
+              &#10003; ¡Mensaje enviado! Te contactaremos pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="footer-brand">
+            <span class="brand-eco">Eco</span><span class="brand-led">LED</span>
+          </div>
+          <p class="footer-tagline">Letreros de neón LED y Arduino personalizados. Fabricados con amor en La Paz, Bolivia.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="footer-title">Navegación</h5>
+          <ul class="footer-nav">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#horarios">Horarios y precios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="footer-title">Redes sociales</h5>
+          <ul class="footer-nav">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">&#9670; Instagram</a></li>
+            <li><a href="https://wa.me/59172540164" target="_blank" rel="noopener">&#9670; WhatsApp</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">&#9670; Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">&#9670; TikTok</a></li>
+          </ul>
+          <p class="footer-address">El Alto, La Paz — Bolivia</p>
+        </div>
+      </div>
+      <hr class="footer-hr" />
+      <p class="footer-copy">© 2026 EcoLED · Todos los derechos reservados · La Paz, Bolivia</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
